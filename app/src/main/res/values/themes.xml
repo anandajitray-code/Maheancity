@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MaheanCity" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/brand_navy</item>
+        <item name="colorPrimaryVariant">@color/brand_navy_dark</item>
+        <item name="colorOnPrimary">#FFFFFF</colorOnPrimary>
+        <item name="android:statusBarColor">@color/brand_navy_dark</item>
+        <item name="android:navigationBarColor">@color/brand_surface</item>
+    </style>
+</resources>
